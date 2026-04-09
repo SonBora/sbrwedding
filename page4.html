@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Gallery</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Kantumruy Pro', sans-serif;
+            background-color: #f9f6f2; /* Elegant light background */
+            color: #333;
+            padding: 20px 10px;
+        }
+
+        .gallery-container {
+            max-width: 500px; 
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .gallery-title {
+            font-size: 1.3rem;
+            color: #c5a667;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .photo-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr); /* 2 photos per row for mobile */
+            gap: 12px;
+            padding: 0 5px;
+        }
+
+        /* --- STYLES FOR IMAGE MOVEMENT --- */
+        .photo-item {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            overflow: hidden;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            border: 3px solid white;
+            
+            /* Add animation: fadeScaleIn, duration: 0.6s, effect: ease-out, forwards ensures it stays at final state */
+            animation: fadeScaleIn 0.6s ease-out forwards;
+            
+            /* Set initial state to invisible */
+            opacity: 0; 
+        }
+
+        .photo-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            
+            /* Continuous slow breathing movement effect */
+            animation: breathe 8s ease-in-out infinite; 
+        }
+
+        /* --- CSS KEYFRAMES FOR MOVEMENT --- */
+        
+        /* 1. Animation for initial appearance (fade-in and slightly scale up) */
+        @keyframes fadeScaleIn {
+            from {
+                opacity: 0;
+                transform: scale(0.9) translateY(10px); /* Starts small and slightly lower */
+            }
+            to {
+                opacity: 1;
+                transform: scale(1) translateY(0); /* Ends normal size and position */
+            }
+        }
+
+        /* 2. Animation for continuous subtle 'breathing' effect */
+        @keyframes breathe {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.03); /* Slow zoom in and out */
+            }
+        }
+
+        /* --- ADDING STAGGERED LOADING EFFECT (DELAY) --- */
+        /* Each subsequent image starts slightly later */
+        .photo-item:nth-child(1) { animation-delay: 0.1s; }
+        .photo-item:nth-child(2) { animation-delay: 0.2s; }
+        .photo-item:nth-child(3) { animation-delay: 0.3s; }
+        .photo-item:nth-child(4) { animation-delay: 0.4s; }
+        .photo-item:nth-child(5) { animation-delay: 0.5s; }
+        .photo-item:nth-child(6) { animation-delay: 0.6s; }
+        .photo-item:nth-child(7) { animation-delay: 0.7s; }
+        .photo-item:nth-child(8) { animation-delay: 0.8s; }
+
+        /* --- BUTTON STYLES (No changes here) --- */
+        .btn-group {
+            margin-top: 35px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            align-items: center;
+        }
+
+        .next-btn {
+            display: inline-block;
+            width: 80%;
+            padding: 12px 0;
+            background: #c5a667;
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1rem;
+            box-shadow: 0 4px 15px rgba(197, 166, 103, 0.3);
+        }
+
+        .back-btn {
+            display: inline-block;
+            color: #888;
+            text-decoration: none;
+            font-size: 0.85rem;
+            border-bottom: 1px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="gallery-container">
+        <h1 class="gallery-title">កម្រងរូបភាពអាពាហ៍ពិពាហ៍របស់យើង</h1>
+        
+        <div class="photo-grid">
+            <div class="photo-item"><img src="photo1.jpg" alt="Photo 1"></div>
+            <div class="photo-item"><img src="photo2.jpg" alt="Photo 2"></div>
+            <div class="photo-item"><img src="photo3.jpg" alt="Photo 3"></div>
+            <div class="photo-item"><img src="photo4.jpg" alt="Photo 4"></div>
+            <div class="photo-item"><img src="photo5.jpg" alt="Photo 5"></div>
+            <div class="photo-item"><img src="photo6.jpg" alt="Photo 6"></div>
+            <div class="photo-item"><img src="photo7.jpg" alt="Photo 7"></div>
+            <div class="photo-item"><img src="photo8.jpg" alt="Photo 8"></div>
+        </div>
+
+        <div class="btn-group">
+            <a href="page5.html" class="next-btn">ទំព័របន្ទាប់</a>
+            
+            <a href="page3.html" class="back-btn">ត្រឡប់ទៅវិញ</a>
+        </div>
+    </div>
+
+</body>
+</html>

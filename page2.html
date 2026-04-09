@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Details - Page 2</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body, html {
+            height: 100%;
+            font-family: 'Kantumruy Pro', sans-serif;
+            background-color: #1a1a1a;
+            overflow-x: hidden;
+        }
+
+        .page-container {
+            position: relative;
+            min-height: 100vh;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        #cardBackground2 {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('zmg2.jpg'); 
+            background-size: cover;
+            background-position: center;
+            z-index: 1;
+            animation: slowZoom 20s infinite alternate;
+        }
+
+        @keyframes slowZoom {
+            from { transform: scale(1); }
+            to { transform: scale(1.1); }
+        }
+
+        .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.65);
+            z-index: 2;
+        }
+
+        .text-content {
+            position: relative;
+            z-index: 3;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            width: 100%;
+            max-width: 450px;
+        }
+
+        .khmer-script { font-size: 1.1rem; margin-bottom: 5px; }
+        .decorative-text { font-family: serif; font-style: italic; font-size: 1.4rem; color: #c5a667; margin-bottom: 10px; }
+        .names { 
+            font-size: 1.8rem; 
+            font-weight: bold; 
+            margin: 15px 0; 
+            border-bottom: 1px solid rgba(197, 166, 103, 0.5); 
+            display: inline-block; 
+            padding: 0 15px; 
+        }
+        
+        /* Adjusted Spacing since countdown is gone */
+        .info-section {
+            margin: 40px 0;
+        }
+
+        .save-the-date { letter-spacing: 4px; font-size: 0.85rem; margin: 20px 0; opacity: 0.9; color: #c5a667; font-weight: bold; }
+        .details { font-size: 1rem; margin-bottom: 8px; }
+
+        .next-page-btn {
+            display: inline-block;
+            margin-top: 40px;
+            padding: 12px 40px;
+            background: linear-gradient(45deg, #c5a667, #e2cf95);
+            color: #1a1a1a;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1rem;
+            transition: 0.4s;
+            box-shadow: 0 4px 15px rgba(197, 166, 103, 0.4);
+        }
+
+        .next-page-btn:hover {
+            transform: scale(1.08);
+            box-shadow: 0 6px 20px rgba(197, 166, 103, 0.6);
+        }
+
+        .loc-icon {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+            display: inline-block;
+            animation: pinJump 2s infinite;
+        }
+
+        @keyframes pinJump {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="page-container">
+        <div id="cardBackground2"></div>
+        <div class="overlay"></div> 
+
+        <div class="text-content">
+            <div data-aos="fade-down" data-aos-duration="1000">
+                <div class="khmer-script">សិរីមង្គលអាពាហ៍ពិពាហ៍</div>
+                <div class="decorative-text">The Wedding Day.</div>
+            </div>
+            
+            <div data-aos="zoom-in" data-aos-delay="300" data-aos-duration="1000">
+                <div class="names khmer-script">សុន បូរ៉ា & លី ស្រីរ៉េត</div>
+            </div>
+            
+            <div class="info-section">
+                <div data-aos="fade-up" data-aos-delay="600">
+                    <div class="save-the-date">SAVE THE DATE</div>
+                    <div class="details khmer-script">ថ្ងៃអាទិត្យ ទី១៥ ខែឧសភា ឆ្នាំ២០២៧</div>
+                    <div class="details khmer-script">ម៉ោង ០៤ : ៣០ រសៀល</div>
+                    <div class="details" style="color: #c5a667;">15 . 05 . 2027 | 4:30 PM</div>
+                </div>
+                
+                <div data-aos="fade-up" data-aos-delay="900" style="margin-top: 30px;">
+                    <div class="loc-icon">📍</div>
+                    <div class="details khmer-script">ផ្លូវចូលក្បាលឆាយ ព្រះសីហនុ</div>
+                </div>
+            </div>
+
+            <div data-aos="zoom-in" data-aos-delay="1200">
+                <a href="page3.html" class="next-page-btn khmer-script">ទំព័របន្ទាប់</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize AOS animations
+        AOS.init({ once: true });
+    </script>
+</body>
+</html>

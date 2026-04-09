@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Invitation</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #b59449;
+            /* Changed to a professional Blue color */
+            --blue: #007bff; 
+            --glass: rgba(0, 0, 0, 0.5); 
+            --blur: blur(15px);
+        }
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: 'Kantumruy Pro', sans-serif;
+            display: flex;
+            justify-content: center;
+        }
+
+        /* --- BACKGROUND IMAGE LAYER --- */
+        .bg-layer {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('img1.jpg') center/cover no-repeat;
+            z-index: -1;
+        }
+
+        .container {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            max-width: 400px;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* WATERFALL ANIMATION */
+        @keyframes slideDown {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .animate {
+            opacity: 0;
+            animation: slideDown 0.8s ease-out forwards;
+        }
+
+        /* Elegant Dark Glass Box */
+        .glass-card {
+            background: var(--glass);
+            backdrop-filter: var(--blur);
+            -webkit-backdrop-filter: var(--blur);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 25px;
+            padding: 25px;
+            width: 100%;
+            margin-bottom: 20px;
+            color: white;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+        }
+
+        .info-row {
+            display: flex;
+            margin-bottom: 20px;
+        }
+
+        .icon {
+            font-size: 1.5rem;
+            margin-right: 15px;
+        }
+
+        .info-text h3 { margin: 0; font-size: 0.85rem; opacity: 0.8; font-weight: normal; }
+        .info-text p { margin: 5px 0 0; font-size: 1rem; line-height: 1.6; font-weight: bold; }
+
+        /* Buttons */
+        .btn-group { width: 100%; display: flex; flex-direction: column; gap: 15px; }
+
+        .btn {
+            padding: 15px;
+            border-radius: 50px;
+            text-align: center;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Updated Map Button to Blue */
+        .map-btn { background: var(--blue); color: white; }
+        .next-btn { background: white; color: #333; }
+
+        .map-btn:hover { background: #0056b3; }
+
+        .dress-code { text-align: center; margin-top: 30px; color: white; text-shadow: 1px 1px 5px rgba(0,0,0,0.5); }
+        .color-dots { display: flex; justify-content: center; gap: 10px; margin-top: 10px; }
+        .dot { width: 30px; height: 30px; border-radius: 50%; border: 2px solid white; }
+
+        /* Delays */
+        .d1 { animation-delay: 0.2s; }
+        .d2 { animation-delay: 0.4s; }
+        .d3 { animation-delay: 0.6s; }
+        .d4 { animation-delay: 0.8s; }
+    </style>
+</head>
+<body>
+
+    <div class="bg-layer"></div>
+
+    <div class="container">
+        <h2 class="animate d1" style="color:white; margin-bottom:30px; text-shadow: 2px 2px 10px rgba(0,0,0,0.5);">ព័ត៌មានកម្មវិធី</h2>
+
+        <div class="glass-card animate d2">
+            <div class="info-row">
+                <div class="icon">📅</div>
+                <div class="info-text">
+                    <h3>កាលបរិច្ឆេទ</h3>
+                    <p>ថ្ងៃសៅរ៏ ទី១៥ ខែមីនា ឆ្នាំ២០២៧<br>ម៉ោង ៥ : ០០ រសៀល</p>
+                </div>
+            </div>
+
+            <div class="info-row">
+                <div class="icon">📍</div>
+                <div class="info-text">
+                    <h3>ទីតាំងកម្មវិធី</h3>
+                    <p>ផ្លូវចូលក្បាលឆាយ ក្រុងព្រះសីហនុ</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="btn-group animate d3">
+            <a href="https://maps.app.goo.gl/FDxdSjTDEeAbZ5KJ6" class="btn map-btn">📍 ចុចទៅកាន់ទីតាំងកម្មវិធី</a>
+            <a href="page7.html" class="btn next-btn">ទំព័របន្ទាប់</a>
+        </div>
+
+        <div class="dress-code animate d4">
+            <h4>ពណ៌សម្លៀកបំពាក់</h4>
+            <div class="color-dots">
+                <div class="dot" style="background: #450216;"></div> 
+                <div class="dot" style="background: #87ceeb;"></div> 
+                <div class="dot" style="background: #2b0202;"></div> 
+                <div class="dot" style="background: #dce6d6;"></div> 
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
